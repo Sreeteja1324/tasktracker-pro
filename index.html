@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TaskTracker Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="logo">📝</div>
+    <h1>TaskTracker Pro</h1>
+    
+    <div id="login-form">
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button id="login-btn">Login</button>
+    </div>
+    
+    <div id="tasks-section" style="display:none;">
+      <div class="header-bar">
+        <button onclick="refreshTasks()" class="refresh-btn">🔄 Refresh</button>
+        <button onclick="logout()" class="logout-btn">Logout</button>
+      </div>
+      
+      <div class="input-row">
+        <input type="text" id="task-input" placeholder="Enter new task">
+        <select id="priority-select">
+          <option value="low">🟢 Low</option>
+          <option value="medium" selected>🟡 Medium</option>
+          <option value="high">🔴 High</option>
+        </select>
+        <button onclick="addTask()" class="add-btn">➕ Add Task</button>
+      </div>
+      
+      <div id="stats" class="stats-bar">0 tasks</div>
+      <ul id="task-list"></ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
